@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.svg" width="96" height="96" alt="CIS-221-82A---1.Statistician icon"></p>
+
 <div align="center">
 
 # Statistician
